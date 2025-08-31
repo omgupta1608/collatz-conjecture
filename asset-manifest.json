@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/collatz-conjecture/static/css/main.c6d87884.css",
+    "main.js": "/collatz-conjecture/static/js/main.0cee6ce6.js",
+    "index.html": "/collatz-conjecture/index.html",
+    "main.c6d87884.css.map": "/collatz-conjecture/static/css/main.c6d87884.css.map",
+    "main.0cee6ce6.js.map": "/collatz-conjecture/static/js/main.0cee6ce6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c6d87884.css",
+    "static/js/main.0cee6ce6.js"
+  ]
+}
